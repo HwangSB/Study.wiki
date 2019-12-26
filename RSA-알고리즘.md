@@ -6,8 +6,8 @@
 개인키(Private Key or Secret Key)로 메시지를 복호화
 
 # 코드(Rust)
-## main 함수
-p, q, e를 지정
+## 키 지정
+p, q, n, e를 선언
 ```rust
 fn main() {
     let p = 61;
@@ -21,8 +21,8 @@ fn main() {
 >N = 61 x 53 = 3233, e = 17
 >```
 
-## modular_inverse 함수
-확장 유클리드 알고리즘을 사용하여 모듈로 역을 구함
+## 모듈로 역
+확장 유클리드 알고리즘을 사용
 ```rust
 pub fn modular_inverse(a: i128, b: i128) -> i128 {
     let mut s = vec![1, 0];
