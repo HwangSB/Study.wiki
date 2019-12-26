@@ -5,7 +5,7 @@
 
 개인키(Private Key or Secret Key)로 메시지를 복호화
 
-# 코드
+# 코드(Rust)
 ## main 함수
 p, q, e를 지정
 ```rust
